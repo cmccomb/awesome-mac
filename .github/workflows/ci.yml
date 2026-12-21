@@ -2,7 +2,7 @@ name: GitHub Actions Build and Deploy awesome-mac
 on:
   push:
     branches:
-      - master
+      - main
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
